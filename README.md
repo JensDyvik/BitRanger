@@ -1,7 +1,5 @@
 # BitRanger
-An inductive switch based tool setter for large format CNC machines. By Jens Dyvik, autumn 2026.
-
-*Work in progress. Documentation in progress. Currently being tested at Bitraf in Oslo, Norway.*
+An inductive switch based tool setter for large format CNC machines. Installed on the [bitraf](https://bitraf.no/) ShopBot in Oslo, Norway. By Jens Dyvik, autumn 2026.
 
 **Links**:
 - [The .stl file for 3D printing replacement consumable probe plates](https://github.com/JensDyvik/BitRanger/blob/main/Stl/bitranger-source-file-Consuable%20plate%20for%20swapping001.stl)
