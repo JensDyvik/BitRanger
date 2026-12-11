@@ -8,12 +8,15 @@ An inductive switch based tool setter for large format CNC machines. By Jens Dyv
 - [All 3D printed parts](https://github.com/JensDyvik/BitRanger/tree/main/Stl)
 - [FreeCAD source file](https://github.com/JensDyvik/BitRanger/blob/main/FreeCAD/bitranger-source-file.FCStd)
 
+**How to use:**
+- Press the **"FN"+"Z Auto Zeroing"** button on the ShopBot keypad then answer prompts from the script
+
 ![](./Images/freecad_shot.png)
 
 **Design attributes:**
 Based on 3D printed parts
 - Designed in FreeCAD
-- Uses a screw slding passed an inductive switch to trigger as the machines moves the bit downwards
+- Uses a screw sliding past an inductive switch to trigger as the machines moves the bit downwards
 - Quick swap consumable probe plate that is easy to 3D print
 
 **BOM**
@@ -31,6 +34,16 @@ Based on 3D printed parts
 ![](./Images/bitranger_v0.2.jpg)
 
 ![](./Images/bitranger_on_bitraf_shopbot_closeup.jpg)
+
+**Why have a tool setter mounted next to the bed:**
+- Makes it faster to set the Z zero after a bit change
+- Makes Z height more consistent when working with multiple bits
+- Smaller chance of user error
+- Z zero based on the height of the bed, reducing the chance of accidental milling to deep into the sacrificial layer of the machine
+- If there are "screw volcanoes" on the bed the job will still cut through *(unlike if a the manual probe plate is used on top of the material resting on top of small "screw volcanoes", which gives incorrect Z height)*
+
+**Tips and tricks**
+- If you need super precise pocket or engraving depths on material of unknown exact thickness
 
 **Results from test round 1 *(Sept-November 2026)***
 - Self tapping M3 screws fixing the rail onto a 3D printed parts came loose over time *(addressed in the design with an upgrade to CNC kitchen threaded heat inserts and switch from PLA to PETG)*
