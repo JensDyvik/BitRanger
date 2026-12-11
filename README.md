@@ -14,12 +14,12 @@ An inductive switch based tool setter for large format CNC machines. By Jens Dyv
 ![](./Images/freecad_shot.png)
 
 **Design attributes:**
-Based on 3D printed parts
+- Based on 3D printed parts
 - Designed in FreeCAD
 - Uses a screw sliding past an inductive switch to trigger as the machines moves the bit downwards
 - Quick swap consumable probe plate that is easy to 3D print
 
-**BOM**
+**BOM:**
 - 12mm linear rail with one lonag and one short carriage
 - Inductive senor, block type
 - An elastic cord
@@ -35,12 +35,13 @@ Based on 3D printed parts
 
 ![](./Images/bitranger_on_bitraf_shopbot_closeup.jpg)
 
-**Why have a tool setter mounted next to the bed:**
+**Why:**
 - Makes it faster to set the Z zero after a bit change
 - Makes Z height more consistent when working with multiple bits
 - Smaller chance of user error
 - Z zero based on the height of the bed, reducing the chance of accidental milling to deep into the sacrificial layer of the machine
 - If there are "screw volcanoes" on the bed the job will still cut through *(unlike if a the manual probe plate is used on top of the material resting on top of small "screw volcanoes", which gives incorrect Z height)*
+- An inductive switch needs no physical contact to trigger, making the mechanism more more resistant to dust and debris compared to physical limit switches
 
 **Tips and tricks**
 - If you need super precise pocket or engraving depths on material of unknown exact thickness
@@ -56,5 +57,8 @@ Based on 3D printed parts
 - Add how to use link *(there is a guide in the bitraf dropbox)*
 - Make a QR code sticker next to the probe on the machine. On for how to use documentation and one for maintenance and documentation *(this repo)*
 - Write up conclusions from test round2 and adjust design if needed
+
+**License:**
+- CC BY 4.0 - https://creativecommons.org/licenses/by/4.0/
 
 
