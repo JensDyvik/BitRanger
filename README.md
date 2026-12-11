@@ -1,5 +1,5 @@
 # BitRanger
-An inductive switch based tool setter for large format CNC machines. Installed on the [bitraf](https://bitraf.no/) ShopBot in Oslo, Norway. By Jens Dyvik, autumn 2026.
+An inductive switch based tool setter for large format CNC machines. Installed on the [bitraf](https://bitraf.no/) ShopBot in Oslo, Norway. By [Jens Dyvik](https://www.dyvikdesign.com/), autumn 2026.
 
 **Links**:
 - [The .stl file for 3D printing replacement consumable probe plates](https://github.com/JensDyvik/BitRanger/blob/main/Stl/bitranger-source-file-Consuable%20plate%20for%20swapping001.stl)
@@ -41,8 +41,13 @@ An inductive switch based tool setter for large format CNC machines. Installed o
 - If there are "screw volcanoes" on the bed the job will still cut through *(unlike if a the manual probe plate is used on top of the material resting on top of small "screw volcanoes", which gives incorrect Z height)*
 - An inductive switch needs no physical contact to trigger, making the mechanism more more resistant to dust and debris compared to physical limit switches
 
-**Tips and tricks**
+**Tips and tricks:**
 - If you need super precise pocket or engraving depths on material of unknown exact thickness: Make a shallow test job fist and measure the depth of cut from the material surface. Then run the probe script again and add or subtract the deviation from the material thickness when prompted.
+
+**Troubleshooting:**
+- The probe height is wrong: Adjust the offset value in the my_variables.sbp file on the shopbot windows computer.
+- The probe plate is not level with the machine: Loosen the three M5 screws holding the probe to the mounting bracket, rotate and re-tighten.
+- The probe plate is physically placed too high or low: Loosen the three M5 screws holding the probe to the mounting bracket and slide the probe up or down and re-tighten. Alternatively: update the probe plate height in CAD, reprint htre probe plate and then upload the new probe plate file to this repo.
 
 **Results from test round 1 *(Sept-November 2026)***
 - Self tapping M3 screws fixing the rail onto a 3D printed parts came loose over time *(addressed in the design with an upgrade to CNC kitchen threaded heat inserts and switch from PLA to PETG)*
