@@ -44,7 +44,7 @@ An inductive switch based tool setter for large format CNC machines. By Jens Dyv
 - An inductive switch needs no physical contact to trigger, making the mechanism more more resistant to dust and debris compared to physical limit switches
 
 **Tips and tricks**
-- If you need super precise pocket or engraving depths on material of unknown exact thickness
+- If you need super precise pocket or engraving depths on material of unknown exact thickness: Make a shallow test job fist and measure the depth of cut from the material surface. Then run the probe script again and add or subtract the deviation from the material thickness when prompted.
 
 **Results from test round 1 *(Sept-November 2026)***
 - Self tapping M3 screws fixing the rail onto a 3D printed parts came loose over time *(addressed in the design with an upgrade to CNC kitchen threaded heat inserts and switch from PLA to PETG)*
